@@ -1,0 +1,5 @@
+fastapi[standard]==0.168.4
+sqlmodel==0.0.51
+pyjwt==2.15.1
+pwdlib[argon2]==0.4.2
+psycopg[binary]==3.3.11

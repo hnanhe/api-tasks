@@ -1,0 +1,12 @@
+# Secrets : ne jamais les versionner
+.env
+.env.*
+!.env.example
+
+# Base locale
+*.db
+
+# Python
+.venv/
+__pycache__/
+.pytest_cache/
