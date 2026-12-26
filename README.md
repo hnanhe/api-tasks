@@ -78,3 +78,7 @@ Après un redémarrage de PostgreSQL, l'API renvoyait des erreurs 500 : elle ré
 - Pas de limite sur les tentatives de connexion
 - Pas de migrations de base de données ni de sauvegardes
 - Pas encore de CI/CD
+
+## Licence
+
+[MIT](LICENSE) : ce code peut être utilisé, modifié et partagé librement, en conservant la mention de copyright.
